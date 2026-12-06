@@ -47,4 +47,6 @@ lib/
    ```
 
 ## 📸 Screenshots
-*(Tip: Add 1–2 screenshots or a screen recording GIF of your running app here before submitting!)*
+<img width="610" height="1200" alt="expense tracker app git" src="https://github.com/user-attachments/assets/47301d53-da44-42dc-b961-80ae33ab8983" />
+
+
